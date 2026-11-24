@@ -1,0 +1,107 @@
+:root {
+  color: yellow;
+}
+
+body {
+  background: #000;
+  padding: 25px;
+  font-family: 'Comic Relief', sans-serif;
+  height: 100vh;
+}
+
+/*testing comments*/
+
+header {
+  height: 10%;
+}
+
+h1 {
+  text-align: center;
+}
+
+main {
+  height: 80%;
+}
+
+a[href*=PingPong], [href*=EndlessRunner] {
+  color: yellow;
+  font-size: 1.2em;
+  display: flex;
+  justify-content: center;
+}
+
+a[href*=PingPong]:hover, [href*=EndlessRunner]:hover {
+  color: magenta;
+  text-decoration: none;
+}
+
+table {
+  border: 5px solid yellow;
+  margin: 0 auto;
+  margin-bottom: 50px;
+  width: 400px;
+  height: 200px;
+  text-align: center;
+  font-size: 1.2em;
+  border-collapse: collapse;
+}
+
+th:hover, td:hover, label:hover, h1:hover {
+  color: magenta;
+  transition-property: color;
+  transition-duration: 0.75s;
+}
+
+.container {
+  border: 5px solid yellow;
+}
+
+.container:hover {
+  border: 5px solid magenta;
+}
+
+.playername {
+  background-color: yellow;
+}
+
+.playername:hover {
+  background-color: magenta;
+  transition-property: background-color;
+  transition-duration: 0.75s;
+}
+
+.submitbutton {
+background-color: black;
+color: yellow;
+}
+
+.submitbutton:hover {
+  background-color: magenta;
+  cursor: pointer;
+  transition-property: background-color, color;
+  transition-duration: 1s;
+  color: black;
+}
+
+footer {
+  border: 10px solid yellow;
+  margin: 20px 20px;
+  border-radius: 20px;
+  padding: 10px;
+  width: 150px;
+  height: 10%;
+}
+
+footer:hover {
+  border: 10px solid magenta;
+  color: magenta;
+  transition-property: color, border;
+  transition-duration: 0.75s;
+}
+
+@media only screen and (max-width: 430px) {
+  header {
+    color: white;
+    margin: 10px;
+  }
+}

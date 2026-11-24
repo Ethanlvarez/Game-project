@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Table Tennis</title>
+</head>
+<body>
+  <canvas id="game" width="1525" height="940"></canvas>
+  <script>
+    var canvas = document.getElementById("game");
+    var ctx = canvas.getContext("2d");
+    function paddle(x, y, width, height) {
+      this.x = x;
+      this.y = y;
+      this.width = width;
+      this.height = height;
+      this.speedModifier = 0;
+      this.hasCollidedWith = function(ball) {
+        var paddleLeftWall = this.x;
+        var paddleRightWall = this.x + this.width;
+        var paddleTopWall = this.y;
+        var paddleBottomWall = this.y + this.height;
+        if(ball.x > paddleLeftWall 
+          && ball.x < paddleRightWall
+          && ball.y > paddleTopWall
+          && ball.y < paddleBottomWall) {
+          return true;
+        }
+        return false;
+      };
+      this.move = function(keyCode) {
+        var nextY = this.y;
+        if(keyCode == 40) {
+          nextY += 10;
+          //moving up speed//
+          this.speedModifer = 1.5;
+        } else if(keyCode == 38) {
+          nextY += -10;
+          //moving down speed//
+          this.speedModifier = 1.5;
+        } else {
+          this.speedModifier = 0;
+        }
+        nextY = nextY < 0 ? 0 : nextY;
+        nextY = nextY + this.height > 940 ? 940 - this.height : nextY;
+        this.y = nextY;
+      };
+    }
+    var player = new paddle (5, 200, 25, 100);
+    var ai = new paddle (1495, 200, 25, 100);
+    //ai and player paddle locations//
+    var ball = { x: 763, y: 470, radius: 10, xSpeed: 5, ySpeed: 0,
+      //ball location//
+      reverseX: function() {
+        this.xSpeed *= -1;
+      },
+      reverseY: function() {
+        this.ySpeed *= -1;
+      },
+      reset: function () {
+        this.x = 763;
+        this.y = 470;
+        this.xSpeed = 5;
+        this.ySpeed = 0;
+      },
+      isBouncing: function() {
+        return ball.ySpeed != 0;
+      },
+      modifyXSpeedBy: function(modification) {
+        modification = this.xSpeed < 0 ? modification * -1 : modification;
+        var nextValue = this.xSpeed + modification;
+        nextValue = Math.abs(nextValue) > 9 ? 9 : nextValue;
+        this.xSpeed = nextValue;
+      },
+      modifyYSpeedBy: function(modification) {
+        modification = this.ySpeed < 0 ? modification * -1 : modification;
+        this.ySpeed += modification;
+      }
+    };
+    function tick() {
+      updateGame();
+      draw()
+      window.setTimeout("tick()", 1000/60);
+      //checks per second//
+    }
+    function getRandomColor() {
+      var letters = '0123456789ABCDEF';
+      var color = '#';
+      for (var i = 0; i < 6; i++) {
+      color += letters[Math.floor(Math.random() * 16)];
+      //random color function//
+  }
+  return color;
+}
+    function updateGame() {
+      ball.x += ball.xSpeed;
+      ball.y += ball.ySpeed;
+      if(ball.x < 0 || ball.x > 1530) {
+        ball.reset();
+      }
+      if(ball.y <= 0 || ball.y >= 950) {
+        ball.reverseY();
+      }
+      var collidedWithPlayer = player.hasCollidedWith(ball);
+      var collidedWithAi = ai.hasCollidedWith(ball);
+      if(collidedWithPlayer || collidedWithAi) {
+        ball.reverseX();
+        ball.modifyXSpeedBy(0.33);
+        var speedUpValue = collidedWithPlayer ? player.speedModifier : ai.speedModifier;
+        ball.modifyYSpeedBy(speedUpValue);
+      }
+      //what happens when a ball collides with a paddle//
+      for(var keyCode in heldDown) {
+        player.move(keyCode);
+      }
+      var aiMiddle = ai.y + (ai.height / 2);
+      if(aiMiddle < ball.y) {
+        ai.move(40);
+      }
+      if(aiMiddle > ball.y) {
+        ai.move(38);
+      }
+
+    }
+    function draw() {
+      ctx.fillStyle = "black";
+      ctx.fillRect(0, 0, 1525, 940);
+      renderPaddle(player);
+      renderPaddle(ai);
+      renderBall(ball);
+    }
+    //background render//
+    function renderPaddle(paddle) {
+      ctx.fillStyle = "blue";
+      ctx.fillRect(paddle.x, paddle.y, paddle.width, paddle.height);
+    }
+    //paddle render//
+    function renderBall(ball) {
+      ctx.beginPath();
+      ctx.arc(ball.x, ball.y, ball.radius, 0, 2 * Math.PI, false);
+      ctx.fillStyle = "orange";
+      ctx.fill();
+    //ball render//
+    }
+    var heldDown = {};
+    window.addEventListener("keydown", function(keyInfo) { heldDown[event.keyCode] = true; }, false);
+    window.addEventListener("keyup", function(keyInfo) { delete heldDown[event.keyCode]; }, false);
+    tick();
+  </script>
+</body>
+</html>
