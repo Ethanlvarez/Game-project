@@ -29,11 +29,11 @@
       };
       this.move = function(keyCode) {
         var nextY = this.y;
-        if(keyCode == 40) {
+        if(keyCode == 83) {
           nextY += 10;
           //moving up speed//
           this.speedModifer = 1.5;
-        } else if(keyCode == 38) {
+        } else if(keyCode == 87) {
           nextY += -10;
           //moving down speed//
           this.speedModifier = 1.5;
@@ -114,10 +114,10 @@
       }
       var aiMiddle = ai.y + (ai.height / 2);
       if(aiMiddle < ball.y) {
-        ai.move(40);
+        ai.move(83);
       }
       if(aiMiddle > ball.y) {
-        ai.move(38);
+        ai.move(87);
       }
 
     }
