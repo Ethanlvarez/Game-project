@@ -12,7 +12,7 @@ body {
 /*testing comments*/
 
 header {
-  height: 10%;
+  height: 20%;
 }
 
 h1 {
@@ -35,6 +35,9 @@ a[href*=PingPong]:hover, [href*=EndlessRunner]:hover {
   text-decoration: none;
 }
 
+nav {
+color: black;
+}
 table {
   border: 5px solid yellow;
   margin: 0 auto;
