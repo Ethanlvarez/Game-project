@@ -35,6 +35,14 @@ button {
   padding: 10px;
 }
 
+button:hover {
+  cursor: pointer;
+  transition-property: border;
+  transition-duration: 1s;
+  color: black;
+  border: 5px solid magenta;
+}
+
 table {
   border: 5px solid yellow;
   margin: 0 auto;
