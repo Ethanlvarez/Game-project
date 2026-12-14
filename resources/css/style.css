@@ -9,7 +9,7 @@ body {
   height: 100vh;
 }
 
-/*testing comments*/
+/*note to self this is how css comments are made*/
 
 header {
   height: 20%;
@@ -23,21 +23,26 @@ main {
   height: 80%;
 }
 
-a[href*=PingPong], [href*=EndlessRunner] {
-  color: yellow;
-  font-size: 1.2em;
-  display: flex;
-  justify-content: center;
-}
-
-a[href*=PingPong]:hover, [href*=EndlessRunner]:hover {
-  color: magenta;
-  text-decoration: none;
-}
-
 nav {
 color: black;
 }
+
+button {
+  background-color: black;
+  color: yellow;
+  border: 5px solid yellow;
+  margin: 10px;
+  padding: 10px;
+}
+
+button:hover {
+  cursor: pointer;
+  transition-property: border;
+  transition-duration: 1s;
+  color: black;
+  border: 5px solid magenta;
+}
+
 table {
   border: 5px solid yellow;
   margin: 0 auto;
@@ -91,7 +96,7 @@ footer {
   margin: 20px 20px;
   border-radius: 20px;
   padding: 10px;
-  width: 150px;
+  width: 300px;
   height: 10%;
 }
 
