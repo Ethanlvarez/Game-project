@@ -33,6 +33,19 @@ button {
   border: 5px solid yellow;
   margin: 10px;
   padding: 10px;
+  float: left;
+  margin-left: 390px;
+  
+}
+
+a {
+  color: yellow;
+}
+
+a:hover {
+  color: magenta;
+  transition-property: color;
+  transition-duration: 1s;
 }
 
 button:hover {
@@ -81,7 +94,6 @@ th:hover, td:hover, label:hover, h1:hover {
 }
 
 .player2name {
-  float: right;
   background-color: yellow;
 }
 
@@ -113,7 +125,6 @@ color: yellow;
 .submitbutton2 {
 background-color: black;
 color: yellow;
-float: right;
 }
 
 .submitbutton2:hover {
@@ -122,6 +133,10 @@ float: right;
   transition-property: background-color, color;
   transition-duration: 1s;
   color: black;
+}
+
+.form2 {
+  float: right;
 }
 
 footer {
