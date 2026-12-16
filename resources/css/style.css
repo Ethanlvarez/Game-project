@@ -23,9 +23,17 @@ main {
   height: 80%;
 }
 
-.main-container {
+.section1container {
   display: inline-flex;
   justify-content: space-between;
+  flex-direction: column;
+}
+
+.section2container {
+  display: inline-flex;
+  justify-content: space-between;
+  flex-direction: column;
+  float: right;
 }
 
 nav {
