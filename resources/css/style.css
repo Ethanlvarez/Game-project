@@ -23,8 +23,13 @@ main {
   height: 80%;
 }
 
+.main-container {
+  display: inline-flex;
+  justify-content: space-between;
+}
+
 nav {
-color: black;
+  color: black;
 }
 
 button {
@@ -35,7 +40,7 @@ button {
   padding: 10px;
   float: left;
   margin-left: 390px;
-  
+
 }
 
 a {
@@ -44,8 +49,6 @@ a {
 
 a:hover {
   color: magenta;
-  transition-property: color;
-  transition-duration: 1s;
 }
 
 button:hover {
@@ -60,32 +63,38 @@ table {
   border: 5px solid yellow;
   margin: 0 auto;
   margin-bottom: 50px;
-  width: 400px;
   height: 200px;
+  width: 400px;
   text-align: center;
   font-size: 1.2em;
-  border-collapse: collapse;
+
 }
 
-.player1table {
-  float: left;
+table:hover {
+  border: 5px solid magenta;
 }
 
-.player2table {
- float: right;
+.player1container {
+  float: left
 }
 
-th:hover, td:hover, label:hover, h1:hover {
+.player2container {
+  float: right;
+}
+
+th:hover,
+td:hover,
+label:hover,
+h1:hover {
   color: magenta;
-  transition-property: color;
-  transition-duration: 0.75s;
 }
 
-.container {
+.item {
   border: 5px solid yellow;
+  width: 100px;
 }
 
-.container:hover {
+.item:hover {
   border: 5px solid magenta;
 }
 
@@ -110,8 +119,8 @@ th:hover, td:hover, label:hover, h1:hover {
 }
 
 .submitbutton1 {
-background-color: black;
-color: yellow;
+  background-color: black;
+  color: yellow;
 }
 
 .submitbutton1:hover {
@@ -123,8 +132,8 @@ color: yellow;
 }
 
 .submitbutton2 {
-background-color: black;
-color: yellow;
+  background-color: black;
+  color: yellow;
 }
 
 .submitbutton2:hover {

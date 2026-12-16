@@ -1,99 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="./resources/css/style.css">
-     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./resources/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
 </head>
+
 <body>
-     <header>
-      <h1>Super Wild Awesome Games (SWAG)</h1>
-      <nav>
-        <ul> 
-          <button class="nav"><a href="./EndlessRunner.html">Endless Runner</a></button>
-        </ul>
-        <ul> 
-          <button class="nav"><a href="/PingPong.html">Ping Pong</a></button>
-        </ul>
-      </nav>
-    </header>
-    <main>
-        <form>
-          <label for="player1name">Player 1 Username:</label>
-          <input type="text" class="player1name">
-          <input class="submitbutton1" type="submit" value="Submit">
-        </form>
-         <form class="form2">
-          <label for="player2name">Player 2 Username:</label>
-          <input type="text" class="player2name">
-          <input class="submitbutton2" type="submit" value="Submit">
-        </form>
-      <section>
-        <table class="player1table">
-          <thead>
-              <tr>
-              <th class='container'>Player</th>
-              <th class='container'>Player Game</th>
-              <th class='container'>Player Score</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class='container'>Player 1</td>
-              <td class='container'>Ping Pong</td>
-              <td class='container'>0</td>
-            </tr>
-            <tr>
-              <td class='container'>Player 1</td>
-              <td class='container'>Endless Runner</td>
-              <td class='container'>0</td>
-            </tr>
-          </tbody>
-          <tfoot>
-            <tr>
-              <td class='container'>Total</td>
-              <td>0</td>
-            </tr>
-          </tfoot>
-        </table>
-      </section>
-      <input type="text">
-      
-      <section>
-        <table class="player2table">
-          <thead>
-              <tr>
-              <th class='container'>Player</th>
-              <th class='container'>Player Game</th>
-              <th class='container'>Player Score</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class='container'>Player 2</td>
-              <td class='container'>Ping Pong</td>
-              <td class='container'>0</td>
-            </tr>
-            <tr>
-              <td class='container'>Player 2</td>
-              <td class='container'>Endless Runner</td>
-              <td class='container'>0</td>
-            </tr>
-          </tbody>
-          <tfoot>
-            <tr>
-              <td class='container'>Total</td>
-              <td>0</td>
-            </tr>
-          </tfoot>
-        </table>
+  <header>
+    <h1>Super Wild Awesome Games (SWAG)</h1>
+    <nav>
+      <ul>
+        <button class="nav"><a href="./EndlessRunner.html">Endless Runner</a></button>
+      </ul>
+      <ul>
+        <button class="nav"><a href="/PingPong.html">Ping Pong</a></button>
+      </ul>
+    </nav>
+  </header>
+  <main class="main-container">
+    <form>
+      <label for="player1name">Player 1 Username:</label>
+      <input type="text" class="player1name">
+      <input class="submitbutton1" type="submit" value="Submit">
+    </form>
+    <table class="player1container">
+      <thead>
+        <tr>
+          <th class='item'>Game</th>
+          <th class='item'>Score</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class='item'>Ping Pong</td>
+          <td class='item'>0</td>
+        </tr>
+        <tr>
+          <td class='item'>Endless Runner</td>
+          <td class='item'>0</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td class='item'>Total</td>
+          <td class="item">0</td>
+        </tr>
+      </tfoot>
+    </table>
+    <form class="form2">
+      <label for="player2name">Player 2 Username:</label>
+      <input type="text" class="player2name">
+      <input class="submitbutton2" type="submit" value="Submit">
+    </form>
+    <table class="player2container">
+      <thead>
+        <tr>
+          <th class='item'>Game</th>
+          <th class='item'>Score</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class='item'>Ping Pong</td>
+          <td class='item'>0</td>
+        </tr>
+        <tr>
+          <td class='item'>Endless Runner</td>
+          <td class='item'>0</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td class='item'>Total</td>
+          <td class='item'>0</td>
+        </tr>
+      </tfoot>
+    </table>
   </main>
-    <footer>
-      <h3>Contact me at: ethanrocky112@gmail.com</h3>
-    </footer>
+  <footer>
+    <h3>Contact me at: ethanrocky112@gmail.com</h3>
+  </footer>
 </body>
+
 </html>
