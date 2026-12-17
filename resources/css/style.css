@@ -61,8 +61,6 @@ a:hover {
 
 button:hover {
   cursor: pointer;
-  transition-property: border;
-  transition-duration: 1s;
   color: black;
   border: 5px solid magenta;
 }
@@ -82,14 +80,6 @@ table:hover {
   border: 5px solid magenta;
 }
 
-.player1container {
-  float: left
-}
-
-.player2container {
-  float: right;
-}
-
 th:hover,
 td:hover,
 label:hover,
@@ -106,54 +96,27 @@ h1:hover {
   border: 5px solid magenta;
 }
 
-.player1name {
+.playername {
   background-color: yellow;
 }
 
-.player2name {
-  background-color: yellow;
-}
-
-.player1name:hover {
+.playername:hover {
   background-color: magenta;
   transition-property: background-color;
   transition-duration: 0.75s;
 }
 
-.player2name:hover {
-  background-color: magenta;
-  transition-property: background-color;
-  transition-duration: 0.75s;
-}
-
-.submitbutton1 {
+.submitbutton {
   background-color: black;
   color: yellow;
 }
 
-.submitbutton1:hover {
+.submitbutton:hover {
   background-color: magenta;
   cursor: pointer;
   transition-property: background-color, color;
   transition-duration: 1s;
   color: black;
-}
-
-.submitbutton2 {
-  background-color: black;
-  color: yellow;
-}
-
-.submitbutton2:hover {
-  background-color: magenta;
-  cursor: pointer;
-  transition-property: background-color, color;
-  transition-duration: 1s;
-  color: black;
-}
-
-.form2 {
-  float: right;
 }
 
 footer {
