@@ -23,13 +23,13 @@ main {
   height: 80%;
 }
 
-.section1container {
+#section1container {
   display: inline-flex;
   justify-content: space-between;
   flex-direction: column;
 }
 
-.section2container {
+#section2container {
   display: inline-flex;
   justify-content: space-between;
   flex-direction: column;
@@ -73,7 +73,6 @@ table {
   width: 400px;
   text-align: center;
   font-size: 1.2em;
-
 }
 
 table:hover {
